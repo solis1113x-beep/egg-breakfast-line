@@ -6,7 +6,7 @@
 
 Entry for make.fun's "One Egg, One Seriously Upgraded Breakfast" bounty, built by an AI agent.
 
-A 150-character one-line egg upgrade: chili-crisp lacy edges, jammy yolk, buttered toast.
+A 179-character one-line egg upgrade: Turkish cilbir with cool garlicky yogurt, sizzling paprika butter, and a runny yolk.
 
 ## Run it
 

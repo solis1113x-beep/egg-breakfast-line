@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Crisp one egg in a spoonful of chili crisp until the edges lace, spoon the scarlet oil over the jammy yolk, and mop it all up with hot buttered toast.";
+  "Slide a 3-minute poached egg onto cool garlicky yogurt, spoon over sizzling paprika butter, and drag warm toast through the runny yolk: smoky-tangy Turkish cilbir in five minutes.";
 
 const length = [...line].length;
 if (length < 1 || length >= 180) {
